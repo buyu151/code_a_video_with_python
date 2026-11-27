@@ -1,6 +1,8 @@
 # Code a video with Python
 
 Code from the Pro Scientia episode **"Make videos with Python: 15 lines of code, then let AI do the rest"** (Nico's AI Lab #6).
+Watch the video: https://www.youtube.com/watch?v=HKPThyRUjQo
+
 Español más abajo.
 
 A video is just pictures shown fast, and a picture is just a grid of numbers. So if you can write a loop, you can make a video.
@@ -39,6 +41,8 @@ The key idea is `t`: it goes from 0 on the first frame to 1 on the last, so it t
 # Hacé videos con Python
 
 Código del episodio de Pro Scientia **"Hacé videos con Python: 15 líneas de código y que la IA haga el resto"** (El Lab de IA de Nico #6).
+
+Mirá el video: https://youtu.be/aTWFR6AaqeY
 
 Un video no es más que imágenes que pasan rápido, y una imagen no es más que una grilla de números. Así que si sabés escribir un bucle, podés hacer un video.
 
