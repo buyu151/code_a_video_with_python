@@ -1,0 +1,1 @@
+In this folder, make a 10-second intro video, intro.py -> intro.mp4: on a dark background, dots on a grid light up one by one, then gather to spell HELLO. Orange accent. 1080p, 30 fps. Use ball.py as the style. When it renders, make a contact sheet of stills from across the video, look at it, and fix anything that looks wrong before you say you're done.
